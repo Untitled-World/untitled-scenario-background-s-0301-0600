@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-scenario-background-s-0301-0600",
+  "kind": "scenario",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-scenario-background-s-0301-0600/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-scenario-background-s-0301-0600/",
+  "status": "planned"
+}
